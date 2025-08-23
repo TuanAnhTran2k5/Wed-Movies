@@ -2,6 +2,7 @@ import React from "react";
 import "./index.scss";
 import { SearchOutlined } from "@ant-design/icons";
 
+ 
 function Header() {
   return (
     <div className="header">

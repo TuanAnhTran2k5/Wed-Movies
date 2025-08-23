@@ -1,0 +1,23 @@
+@import "/src/styles/mixin/layout.scss";
+
+.demo{
+    background-color: aqua;
+
+    // PC
+    @include sp{
+        background-color: blue;
+    }
+
+// Tablet
+@include tablet{
+    background-color: yellow;
+}
+
+
+// Phone
+// @include pc{
+//     background-color: red;
+// }
+}
+
+

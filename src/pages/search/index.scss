@@ -1,0 +1,26 @@
+@import "/src/styles/mixin/layout.scss";
+
+.search-page {
+  color: white;
+  h2 {
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  .movieList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    .movie-card {
+      width: calc(100% / 5 - 16px);
+
+      @include tablet {
+        width: calc(100% / 4 - 15px);
+      }
+      @include sp {
+        width: calc(100% / 2 - 10px);
+      }
+    }
+  }
+}
