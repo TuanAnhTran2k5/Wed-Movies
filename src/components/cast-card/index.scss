@@ -1,0 +1,30 @@
+.cast-card{
+    width: 150px;
+    height: fit-content;
+    
+
+    &__img{
+        width: 100%;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: 50%;
+        object-position: center;
+
+
+    }
+
+    &__name{
+        font-size: 15px;
+        font-weight: 600;
+        color: #fff;
+        text-align: center;
+    }
+
+    &__character{
+           font-size: 14px;
+        font-weight: 600;
+        color: #fff;
+        opacity: 0.7;
+        text-align: center;
+    }
+}
